@@ -7,7 +7,7 @@ filters (Pakistan, USA, UK, Canada, Germany/Europe, Turkey), search, currency
 and pay details, and a detail view for every website. 44 are confirmed for
 Pakistan.
 
-Live: https://online-earning-websites.vercel.app/
+Live: https://onlineearningwebsites.vercel.app/
 
 ## Run locally
 
