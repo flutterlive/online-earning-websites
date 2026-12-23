@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://online-earning-websites.vercel.app/sitemap.xml
