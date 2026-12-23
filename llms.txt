@@ -1,0 +1,14 @@
+# Online Earning Websites
+
+> 110 direct online earning websites with country filters, search, pay and withdraw details. 44 confirmed for Pakistan.
+
+Live site: https://onlineearningwebsites.vercel.app/
+
+## What this site is
+- A directory of direct earning websites (not job-search websites)
+- Country filters: Pakistan, USA, UK, Canada, Germany/Europe, Turkey
+- Pay methods include Payoneer, JazzCash and direct bank payment
+- Scam warning: if a website asks for a deposit first, it is a scam
+
+## Tags
+#AIwebsite #onlineearning #multipleplatformforonlineearning #earnmoneyonline #onlinework #Pakistan
