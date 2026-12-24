@@ -17,7 +17,6 @@ http://localhost:8000/
 
 ## SEO tags
 
-#AIwebsite #onlineearning #multipleplatformforonlineearning #earnmoneyonline
-#onlinework #Pakistan #freelancing #Payoneer #JazzCash #workfromhome
+#aiwebsites #rehmantools
 
-Built by Rehman Flutter — Flutter app & website developer.
+Built by Rehman Flutter.
